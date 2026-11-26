@@ -1,0 +1,62 @@
+[2026-11-22 11:21:04] This is codeql execute queries -J-Xmx1800M --off-heap-ram=1362 --verbosity=progress --logdir=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-db\log --evaluator-log-level=5 --warnings=show --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml --dynamic-join-order-mode=none -- C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-db\db-python path:C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:21:04] Calling plumbing command: codeql resolve queries --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml --format=json -- path:C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:21:05] [PROGRESS] resolve queries> Recording pack reference codeql-custom-queries-python at C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python.
+[2026-11-22 11:21:05] Plumbing command codeql resolve queries completed:
+                      [
+                        "C:\\Users\\jojua\\OneDrive\\Documentos\\Proyectos 7°\\Seguridad informatica\\codeql-custom-queries-python\\example.ql"
+                      ]
+[2026-11-22 11:21:05] Refusing fancy output: The terminal is not an xterm: 
+[2026-11-22 11:21:05] Creating executor with 1 threads.
+[2026-11-22 11:21:05] [PROGRESS] execute queries> Resolving data extensions.
+[2026-11-22 11:21:05] Calling plumbing command: codeql resolve extensions --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml --include-extension-row-locations path:C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:21:05] Calling plumbing command: codeql resolve queries --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml --allow-library-packs --format startingpacks -- path:C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:21:05] [PROGRESS] resolve queries> Recording pack reference codeql-custom-queries-python at C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python.
+[2026-11-22 11:21:05] Plumbing command codeql resolve queries completed:
+                      [
+                        "C:\\Users\\jojua\\OneDrive\\Documentos\\Proyectos 7°\\Seguridad informatica\\codeql-custom-queries-python"
+                      ]
+[2026-11-22 11:21:05] Calling plumbing command: codeql resolve extensions-by-pack --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml --include-extension-row-locations -- C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql-custom-queries-python: not 0.0.1 {root: codeql-custom-queries-python@0.0.1}
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql-custom-queries-python: 0.0.1 {codeql-custom-queries-python: not 0.0.1 {root: codeql-custom-queries-python@0.0.1}}
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql-custom-queries-python: * [*], codeql/python-all: not * {dependency: codeql-custom-queries-python@* [*] requires codeql/python-all@*}
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack> [DECISION 1] codeql-custom-queries-python: 0.0.1
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/python-all: * {codeql-custom-queries-python: * [*], codeql/python-all: not * {dependency: codeql-custom-queries-python@* [*] requires codeql/python-all@*}}
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*] {pack not found: codeql/python-all}
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack> [CONFLICT] codeql/python-all: * [*] {pack not found: codeql/python-all}
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack>   [CONSTRAINT] codeql-custom-queries-python: 0.0.1
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack>   [CONSTRAINT] codeql/python-all: *
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack>   [SATISFIER] derivation: codeql/python-all: *
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack>   [ALMOST_SATISFIER] <none>
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql-custom-queries-python: * [*] {conflict}
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack> [FAILURE]
+[2026-11-22 11:21:05] [SPAMMY] resolve extensions-by-pack>   Because 'codeql-custom-queries-python' depends on 'codeql/python-all@*', but pack 'codeql/python-all' was not found, version solving failed.
+[2026-11-22 11:21:05] [ERROR] resolve extensions-by-pack> Referenced pack 'codeql/python-all' was not found locally, and no lock file is present for 'codeql-custom-queries-python'. Run 'codeql pack install' to create the lock file and download the dependencies. (C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\qlpack.yml:1,1-1)
+[2026-11-22 11:21:05] [ERROR] resolve extensions-by-pack> No valid pack solution found:
+                              Because 'codeql-custom-queries-python' depends on 'codeql/python-all@*', but pack 'codeql/python-all' was not found, version solving failed.
+                               (C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\qlpack.yml:1,1-1)
+[2026-11-22 11:21:05] Sequence stamp origin is -5842838869688553909
+[2026-11-22 11:21:05] Pausing evaluation to close the cache at sequence stamp o+0
+[2026-11-22 11:21:05] The disk cache is freshly trimmed; leave it be.
+[2026-11-22 11:21:05] Unpausing evaluation
+[2026-11-22 11:21:05] This NaiveBuddyAllocator requested 0 eviction rounds.
+[2026-11-22 11:21:05] Exception caught at top level: A 'codeql resolve extensions-by-pack' operation failed with error code 2
+                      com.semmle.cli2.picocli.PlumbingRunner.call(PlumbingRunner.java:75)
+                      com.semmle.cli2.picocli.SubcommandCommon.callPlumbingInProcess(SubcommandCommon.java:171)
+                      com.semmle.cli2.resolve.ResolveExtensionsCommand.executeJSON(ResolveExtensionsCommand.java:59)
+                      com.semmle.cli2.resolve.ResolveExtensionsCommand.executeJSON(ResolveExtensionsCommand.java:18)
+                      com.semmle.cli2.picocli.SimpleJsonSubcommand.executeInsistingOnJSONWithExistingMessages(SimpleJsonSubcommand.java:121)
+                      com.semmle.cli2.picocli.SubcommandCommon.withCompilationMessages(SubcommandCommon.java:447)
+                      com.semmle.cli2.picocli.SimpleJsonSubcommand.executeInsistingOnJSON(SimpleJsonSubcommand.java:110)
+                      com.semmle.cli2.picocli.PlumbingRunner.call(PlumbingRunner.java:61)
+                      com.semmle.cli2.picocli.SubcommandCommon.callPlumbingInProcess(SubcommandCommon.java:171)
+                      com.semmle.cli2.execute.ExecuteQueriesCommand.resolveExtensions(ExecuteQueriesCommand.java:946)
+                      com.semmle.cli2.execute.ExecuteQueriesCommand.executeSubcommand(ExecuteQueriesCommand.java:501)
+                      com.semmle.cli2.picocli.SubcommandCommon.lambda$executeSubcommandWithMessages$5(SubcommandCommon.java:890)
+                      com.semmle.cli2.picocli.SubcommandCommon.withCompilationMessages(SubcommandCommon.java:447)
+                      com.semmle.cli2.picocli.SubcommandCommon.executeSubcommandWithMessages(SubcommandCommon.java:888)
+                      com.semmle.cli2.picocli.SubcommandCommon.toplevelMain(SubcommandCommon.java:781)
+                      com.semmle.cli2.picocli.SubcommandCommon.call(SubcommandCommon.java:760)
+                      com.semmle.cli2.picocli.SubcommandMaker.runMain(SubcommandMaker.java:238)
+                      com.semmle.cli2.picocli.SubcommandMaker.runMain(SubcommandMaker.java:259)
+                      com.semmle.cli2.CodeQL.main(CodeQL.java:113)
+[2026-11-22 11:21:05] [SPAMMY] execute queries> Failed to write 1 diagnostics for execute queries since this subcommand could not determine its diagnostic directory.

@@ -1,0 +1,56 @@
+From: "Soporte PayPal" <seguridad@notificaciones-paypal-update.com>
+To: usuario@ejemplo.com
+Subject: [URGENTE] Tu cuenta ha sido bloqueada temporalmente
+Date: Tue, 24 Nov 2026 12:30:00 -0600
+Message-ID: <20261124-phish-alert-9921@paypal-fake.com>
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="----=_Part_9921_847192.1700000000"
+Received-SPF: fail (mymailserver.com: domain of seguridad@notificaciones-paypal-update.com does not designate 198.51.100.15 as permitted sender)
+Authentication-Results: mymailserver.com;
+    spf=fail (sender IP is 198.51.100.15) smtp.mailfrom=seguridad@notificaciones-paypal-update.com;
+    dkim=fail reason="signature verification failed";
+    dmarc=fail (p=REJECT dis=NONE) header.from=notificaciones-paypal-update.com
+
+------=_Part_9921_847192.1700000000
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+Estimado cliente,
+
+Hemos detectado actividad sospechosa en su cuenta. Para reactivar sus servicios inmediatamente, verifique su identidad en el siguiente enlace oficial:
+http://testsafebrowsing.appspot.com/s/phishing.html
+
+Si no verifica en las proximas 24 horas, su cuenta sera dada de baja permanentemente.
+
+Atentamente,
+Equipo de Seguridad
+
+------=_Part_9921_847192.1700000000
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: 7bit
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alerta de Seguridad</title>
+</head>
+<body style="font-family: Arial, sans-serif;">
+    <div style="max-width: 600px; margin: 0 auto; padding: 20px; border: 1px solid #ddd;">
+        <h2 style="color: #d9534f;">Alerta de Seguridad Crítica</h2>
+        <p>Estimado usuario,</p>
+        <p>Hemos suspendido temporalmente su cuenta debido a intentos de inicio de sesión no autorizados.</p>
+        <p>Haga clic en el botón a continuación para verificar sus credenciales y restablecer el acceso:</p>
+        <p style="text-align: center; margin: 30px 0;">
+            <a href="http://testsafebrowsing.appspot.com/s/phishing.html" 
+               style="background-color: #0070ba; color: white; padding: 12px 25px; text-decoration: none; border-radius: 4px; font-weight: bold;">
+                Verificar Mi Cuenta Ahora
+            </a>
+        </p>
+        <p style="font-size: 12px; color: #777;">
+            Si el botón no funciona, copie y pegue esta URL en su navegador: <br>
+            <a href="http://testsafebrowsing.appspot.com/s/malware.html">https://www.paypal.com/seguridad/verificar</a>
+        </p>
+    </div>
+</body>
+</html>
+------=_Part_9921_847192.1700000000--

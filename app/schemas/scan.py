@@ -1,10 +1,14 @@
 from datetime import datetime
 from typing import Any, Dict, Union
-from pydantic import BaseModel, ConfigDict, HttpUrl
+from pydantic import BaseModel, ConfigDict, Field, HttpUrl
 
 
 class URLScanRequest(BaseModel):
     url: HttpUrl
+
+
+class RawEmailScanRequest(BaseModel):
+    raw_email: str = Field(..., min_length=1)
 
 
 class ScanResponse(BaseModel):

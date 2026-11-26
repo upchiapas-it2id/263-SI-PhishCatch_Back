@@ -1,0 +1,11 @@
+[2026-11-22 11:46:49] This is codeql query run --database=.\codeql-db-clean .\codeql-custom-queries-python\example.ql
+[2026-11-22 11:46:49] Log file was started late.
+[2026-11-22 11:46:49] Calling plumbing command: codeql resolve ram --dataset=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-db-clean\db-python --format=json
+[2026-11-22 11:46:49] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx1800M",
+                        "--off-heap-ram=1362"
+                      ]
+[2026-11-22 11:46:49] Spawning plumbing command: execute queries -J-Xmx1800M --off-heap-ram=1362 --verbosity=progress --logdir=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-db-clean\log --evaluator-log-level=5 --warnings=show --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml --dynamic-join-order-mode=none -- C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-db-clean\db-python path:C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:47:07] Plumbing command codeql execute queries terminated with status 0.
+[2026-11-22 11:47:07] Exiting with code 0

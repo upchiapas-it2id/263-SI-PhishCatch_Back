@@ -1,0 +1,1587 @@
+[2026-11-22 11:24:07] This is codeql execute queries -J-Xmx1800M --off-heap-ram=1362 --verbosity=progress --logdir=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-db\log --evaluator-log-level=5 --warnings=show --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml --dynamic-join-order-mode=none -- C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-db\db-python path:C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:24:07] Calling plumbing command: codeql resolve queries --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml --format=json -- path:C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:24:08] [PROGRESS] resolve queries> Recording pack reference codeql-custom-queries-python at C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python.
+[2026-11-22 11:24:08] Plumbing command codeql resolve queries completed:
+                      [
+                        "C:\\Users\\jojua\\OneDrive\\Documentos\\Proyectos 7°\\Seguridad informatica\\codeql-custom-queries-python\\example.ql"
+                      ]
+[2026-11-22 11:24:08] Refusing fancy output: The terminal is not an xterm: 
+[2026-11-22 11:24:08] Creating executor with 1 threads.
+[2026-11-22 11:24:08] [PROGRESS] execute queries> Resolving data extensions.
+[2026-11-22 11:24:08] Calling plumbing command: codeql resolve extensions --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml --include-extension-row-locations path:C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:24:08] Calling plumbing command: codeql resolve queries --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml --allow-library-packs --format startingpacks -- path:C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:24:08] [PROGRESS] resolve queries> Recording pack reference codeql-custom-queries-python at C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python.
+[2026-11-22 11:24:08] Plumbing command codeql resolve queries completed:
+                      [
+                        "C:\\Users\\jojua\\OneDrive\\Documentos\\Proyectos 7°\\Seguridad informatica\\codeql-custom-queries-python"
+                      ]
+[2026-11-22 11:24:08] Calling plumbing command: codeql resolve extensions-by-pack --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml --include-extension-row-locations -- C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql-custom-queries-python: not 0.0.1 {root: codeql-custom-queries-python@0.0.1}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql-custom-queries-python: 0.0.1 {codeql-custom-queries-python: not 0.0.1 {root: codeql-custom-queries-python@0.0.1}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql-custom-queries-python: * [*], codeql/python-all: not * [*] {dependency: codeql-custom-queries-python@* [*] requires codeql/python-all@*}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 1] codeql-custom-queries-python: 0.0.1
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/python-all: * [*] {codeql-custom-queries-python: * [*], codeql/python-all: not * [*] {dependency: codeql-custom-queries-python@* [*] requires codeql/python-all@*}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/concepts: not * [*] {dependency: codeql/python-all@* [*] requires codeql/concepts@0.0.36}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/dataflow: not * [*] {dependency: codeql/python-all@* [*] requires codeql/dataflow@2.1.18}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/mad: not * [*] {dependency: codeql/python-all@* [*] requires codeql/mad@1.0.62}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/regex: not * [*] {dependency: codeql/python-all@* [*] requires codeql/regex@1.0.62}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/threat-models: not * [*] {dependency: codeql/python-all@* [*] requires codeql/threat-models@1.1.2}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/tutorial: not * [*] {dependency: codeql/python-all@* [*] requires codeql/tutorial@1.0.62}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/util: not * [*] {dependency: codeql/python-all@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/xml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/xml@1.0.62}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/yaml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/yaml@1.0.62}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 2] codeql/python-all: 7.2.10
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/yaml: * [*] {codeql/python-all: * [*], codeql/yaml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/yaml@1.0.62}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/xml: * [*] {codeql/python-all: * [*], codeql/xml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/xml@1.0.62}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/util: * [*] {codeql/python-all: * [*], codeql/util: not * [*] {dependency: codeql/python-all@* [*] requires codeql/util@2.0.49}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/tutorial: * [*] {codeql/python-all: * [*], codeql/tutorial: not * [*] {dependency: codeql/python-all@* [*] requires codeql/tutorial@1.0.62}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/threat-models: * [*] {codeql/python-all: * [*], codeql/threat-models: not * [*] {dependency: codeql/python-all@* [*] requires codeql/threat-models@1.1.2}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/regex: * [*] {codeql/python-all: * [*], codeql/regex: not * [*] {dependency: codeql/python-all@* [*] requires codeql/regex@1.0.62}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/mad: * [*] {codeql/python-all: * [*], codeql/mad: not * [*] {dependency: codeql/python-all@* [*] requires codeql/mad@1.0.62}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/dataflow: * [*] {codeql/python-all: * [*], codeql/dataflow: not * [*] {dependency: codeql/python-all@* [*] requires codeql/dataflow@2.1.18}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/concepts: * [*] {codeql/python-all: * [*], codeql/concepts: not * [*] {dependency: codeql/python-all@* [*] requires codeql/concepts@0.0.36}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/concepts: * [*], codeql/dataflow: not * [*] {dependency: codeql/concepts@* [*] requires codeql/dataflow@2.1.18}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/concepts: * [*], codeql/util: not * [*] {dependency: codeql/concepts@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 3] codeql/concepts: 0.0.36
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/controlflow: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/controlflow@2.0.46}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/ssa: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/ssa@2.0.38}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/typetracking: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/typetracking@2.0.46}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/util: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 4] codeql/dataflow: 2.1.18
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/typetracking: * [*] {codeql/dataflow: * [*], codeql/typetracking: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/typetracking@2.0.46}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/ssa: * [*] {codeql/dataflow: * [*], codeql/ssa: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/ssa@2.0.38}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/controlflow: * [*] {codeql/dataflow: * [*], codeql/controlflow: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/controlflow@2.0.46}}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/controlflow: * [*], codeql/util: not * [*] {dependency: codeql/controlflow@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 5] codeql/controlflow: 2.0.46
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/mad: * [*], codeql/dataflow: not * [*] {dependency: codeql/mad@* [*] requires codeql/dataflow@2.1.18}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/mad: * [*], codeql/util: not * [*] {dependency: codeql/mad@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 6] codeql/mad: 1.0.62
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/regex: * [*], codeql/util: not * [*] {dependency: codeql/regex@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 7] codeql/regex: 1.0.62
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/ssa: * [*], codeql/controlflow: not * [*] {dependency: codeql/ssa@* [*] requires codeql/controlflow@2.0.46}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/ssa: * [*], codeql/util: not * [*] {dependency: codeql/ssa@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 8] codeql/ssa: 2.0.38
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 9] codeql/threat-models: 1.1.2
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 10] codeql/tutorial: 1.0.62
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/typetracking: * [*], codeql/util: not * [*] {dependency: codeql/typetracking@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 11] codeql/typetracking: 2.0.46
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 12] codeql/util: 2.0.49
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/xml: * [*], codeql/util: not * [*] {dependency: codeql/xml@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 13] codeql/xml: 1.0.62
+[2026-11-22 11:24:08] [SPAMMY] resolve extensions-by-pack> [DECISION 14] codeql/yaml: 1.0.62
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\ext\default-threat-models-fixup.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/threat-models:threatModelConfiguration: 1 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\AntiSSRF.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:barrierGuardModel: 1 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\Asyncpg.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sinkModel: 5 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 6 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\Azure.Keyvault.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sinkModel: 4 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\Azure.Storage.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sinkModel: 29 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\Django.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:barrierGuardModel: 1 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\Eventlet.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 2 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\Gevent.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 1 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\Stdlib.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sourceModel: 12 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sinkModel: 2 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:summaryModel: 76 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:neutralModel: 0 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 2 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeVariableModel: 0 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\agent.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sinkModel: 1 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\anthropic.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sinkModel: 6 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 1 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\builtins.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 244 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\data\internal\empty.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sourceModel: 0 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sinkModel: 0 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:barrierModel: 0 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:barrierGuardModel: 0 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:summaryModel: 0 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:neutralModel: 0 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 0 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeVariableModel: 0 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\data\internal\subclass-capture\ALL.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 58275 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\fastmcp.model.yml.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sourceModel: 5 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 2 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\lxml.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:summaryModel: 1 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\mcp.model.yml.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sourceModel: 5 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 3 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\openai.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sinkModel: 4 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 1 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmle\python\frameworks\xml.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:summaryModel: 1 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\threat-models\1.1.2\ext\supported-threat-models.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/threat-models:threatModelConfiguration: 1 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\threat-models\1.1.2\ext\threat-model-grouping.model.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/threat-models:threatModelGrouping: 16 tuples.
+[2026-11-22 11:24:08] [PROGRESS] resolve extensions-by-pack> Loading data extensions in C:\Users\jojua\.codeql\packages\codeql\util\2.0.49\ext\default-alert-filter.json.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/util:restrictAlertsTo: 0 tuples.
+[2026-11-22 11:24:08] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/util:restrictAlertsToExactLocation: 0 tuples.
+[2026-11-22 11:24:08] Plumbing command codeql resolve extensions-by-pack completed:
+                      {
+                        "models" : [ ],
+                        "data" : {
+                          "C:\\Users\\jojua\\OneDrive\\Documentos\\Proyectos 7°\\Seguridad informatica\\codeql-custom-queries-python" : [
+                            {
+                              "predicate" : "threatModelConfiguration",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\ext\\default-threat-models-fixup.model.json",
+                              "index" : 0,
+                              "firstRowId" : 0,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=11",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "barrierGuardModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\AntiSSRF.model.json",
+                              "index" : 0,
+                              "firstRowId" : 1,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Asyncpg.model.json",
+                              "index" : 0,
+                              "firstRowId" : 2,
+                              "rowCount" : 5,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=10+1+2+1+2",
+                                "columnNumbers" : "A=9*5"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Asyncpg.model.json",
+                              "index" : 1,
+                              "firstRowId" : 7,
+                              "rowCount" : 6,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=26+4+1*2+2+1",
+                                "columnNumbers" : "A=9*6"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Azure.Keyvault.model.json",
+                              "index" : 0,
+                              "firstRowId" : 13,
+                              "rowCount" : 4,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1*3",
+                                "columnNumbers" : "A=9*4"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Azure.Storage.model.json",
+                              "index" : 0,
+                              "firstRowId" : 17,
+                              "rowCount" : 29,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1*28",
+                                "columnNumbers" : "A=9*29"
+                              }
+                            },
+                            {
+                              "predicate" : "barrierGuardModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Django.model.json",
+                              "index" : 0,
+                              "firstRowId" : 46,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Eventlet.model.json",
+                              "index" : 0,
+                              "firstRowId" : 47,
+                              "rowCount" : 2,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=10+2",
+                                "columnNumbers" : "A=9*2"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Gevent.model.json",
+                              "index" : 0,
+                              "firstRowId" : 49,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=10",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 0,
+                              "firstRowId" : 50,
+                              "rowCount" : 12,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1*9+2+1",
+                                "columnNumbers" : "A=9*12"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 1,
+                              "firstRowId" : 62,
+                              "rowCount" : 2,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=30+2",
+                                "columnNumbers" : "A=9*2"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 2,
+                              "firstRowId" : 64,
+                              "rowCount" : 76,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=43+1+2+4+2*2+4+2*3+1+2+1+2+1+2+4+2+4+2*2+3+2*2+3+1+2*4+4+1+4+1+4+1*5+2*4+4+1+2*4+1*3+3+1*3+2*10+3+2+3+4+1+2*2+1+2",
+                                "columnNumbers" : "A=9*76"
+                              }
+                            },
+                            {
+                              "predicate" : "neutralModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 3,
+                              "firstRowId" : 140,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 4,
+                              "firstRowId" : 140,
+                              "rowCount" : 2,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=212+2",
+                                "columnNumbers" : "A=9*2"
+                              }
+                            },
+                            {
+                              "predicate" : "typeVariableModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 5,
+                              "firstRowId" : 142,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\agent.model.json",
+                              "index" : 0,
+                              "firstRowId" : 142,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\anthropic.model.json",
+                              "index" : 0,
+                              "firstRowId" : 143,
+                              "rowCount" : 6,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1*5",
+                                "columnNumbers" : "A=9*6"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\anthropic.model.json",
+                              "index" : 1,
+                              "firstRowId" : 149,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=23",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\builtins.model.json",
+                              "index" : 0,
+                              "firstRowId" : 150,
+                              "rowCount" : 244,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=10+1*243",
+                                "columnNumbers" : "A=9*244"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 0,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 1,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "barrierModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 2,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "barrierGuardModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 3,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 4,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "neutralModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 5,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 6,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeVariableModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 7,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\subclass-capture\\ALL.model.json",
+                              "index" : 0,
+                              "firstRowId" : 394,
+                              "rowCount" : 58275,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=10+1*58274",
+                                "columnNumbers" : "A=9*58275"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\fastmcp.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 58669,
+                              "rowCount" : 5,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1+2+1*2",
+                                "columnNumbers" : "A=9*5"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\fastmcp.model.yml",
+                              "index" : 1,
+                              "firstRowId" : 58674,
+                              "rowCount" : 2,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=21+1",
+                                "columnNumbers" : "A=9*2"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\lxml.model.json",
+                              "index" : 0,
+                              "firstRowId" : 58676,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\mcp.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 58677,
+                              "rowCount" : 5,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=10+1*2+2+1",
+                                "columnNumbers" : "A=9*5"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\mcp.model.yml",
+                              "index" : 1,
+                              "firstRowId" : 58682,
+                              "rowCount" : 3,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=22+1*2",
+                                "columnNumbers" : "A=9*3"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\openai.model.json",
+                              "index" : 0,
+                              "firstRowId" : 58685,
+                              "rowCount" : 4,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1*3",
+                                "columnNumbers" : "A=9*4"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\openai.model.json",
+                              "index" : 1,
+                              "firstRowId" : 58689,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=21",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\xml.model.json",
+                              "index" : 0,
+                              "firstRowId" : 58690,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "threatModelConfiguration",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\threat-models\\1.1.2\\ext\\supported-threat-models.model.json",
+                              "index" : 0,
+                              "firstRowId" : 58691,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "threatModelGrouping",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\threat-models\\1.1.2\\ext\\threat-model-grouping.model.json",
+                              "index" : 0,
+                              "firstRowId" : 58692,
+                              "rowCount" : 16,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=10+3+1+3+1*5+3+1+5+1*3+3",
+                                "columnNumbers" : "A=9*16"
+                              }
+                            },
+                            {
+                              "predicate" : "restrictAlertsTo",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\util\\2.0.49\\ext\\default-alert-filter.json",
+                              "index" : 0,
+                              "firstRowId" : 58708,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "restrictAlertsToExactLocation",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\util\\2.0.49\\ext\\default-alert-filter.json",
+                              "index" : 1,
+                              "firstRowId" : 58708,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            }
+                          ]
+                        },
+                        "threatModels" : {
+                          "C:\\Users\\jojua\\OneDrive\\Documentos\\Proyectos 7°\\Seguridad informatica\\codeql-custom-queries-python" : {
+                            "extensions" : [
+                              {
+                                "data" : [ ],
+                                "addsTo" : {
+                                  "extensible" : "threatModelConfiguration",
+                                  "checkPresence" : true,
+                                  "packName" : "codeql/threat-models"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "extensionPacks" : [ ]
+                      }
+[2026-11-22 11:24:08] Plumbing command codeql resolve extensions completed:
+                      {
+                        "models" : [ ],
+                        "data" : {
+                          "C:\\Users\\jojua\\OneDrive\\Documentos\\Proyectos 7°\\Seguridad informatica\\codeql-custom-queries-python" : [
+                            {
+                              "predicate" : "threatModelConfiguration",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\ext\\default-threat-models-fixup.model.json",
+                              "index" : 0,
+                              "firstRowId" : 0,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=11",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "barrierGuardModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\AntiSSRF.model.json",
+                              "index" : 0,
+                              "firstRowId" : 1,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Asyncpg.model.json",
+                              "index" : 0,
+                              "firstRowId" : 2,
+                              "rowCount" : 5,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=10+1+2+1+2",
+                                "columnNumbers" : "A=9*5"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Asyncpg.model.json",
+                              "index" : 1,
+                              "firstRowId" : 7,
+                              "rowCount" : 6,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=26+4+1*2+2+1",
+                                "columnNumbers" : "A=9*6"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Azure.Keyvault.model.json",
+                              "index" : 0,
+                              "firstRowId" : 13,
+                              "rowCount" : 4,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1*3",
+                                "columnNumbers" : "A=9*4"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Azure.Storage.model.json",
+                              "index" : 0,
+                              "firstRowId" : 17,
+                              "rowCount" : 29,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1*28",
+                                "columnNumbers" : "A=9*29"
+                              }
+                            },
+                            {
+                              "predicate" : "barrierGuardModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Django.model.json",
+                              "index" : 0,
+                              "firstRowId" : 46,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Eventlet.model.json",
+                              "index" : 0,
+                              "firstRowId" : 47,
+                              "rowCount" : 2,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=10+2",
+                                "columnNumbers" : "A=9*2"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Gevent.model.json",
+                              "index" : 0,
+                              "firstRowId" : 49,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=10",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 0,
+                              "firstRowId" : 50,
+                              "rowCount" : 12,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1*9+2+1",
+                                "columnNumbers" : "A=9*12"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 1,
+                              "firstRowId" : 62,
+                              "rowCount" : 2,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=30+2",
+                                "columnNumbers" : "A=9*2"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 2,
+                              "firstRowId" : 64,
+                              "rowCount" : 76,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=43+1+2+4+2*2+4+2*3+1+2+1+2+1+2+4+2+4+2*2+3+2*2+3+1+2*4+4+1+4+1+4+1*5+2*4+4+1+2*4+1*3+3+1*3+2*10+3+2+3+4+1+2*2+1+2",
+                                "columnNumbers" : "A=9*76"
+                              }
+                            },
+                            {
+                              "predicate" : "neutralModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 3,
+                              "firstRowId" : 140,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 4,
+                              "firstRowId" : 140,
+                              "rowCount" : 2,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=212+2",
+                                "columnNumbers" : "A=9*2"
+                              }
+                            },
+                            {
+                              "predicate" : "typeVariableModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\Stdlib.model.json",
+                              "index" : 5,
+                              "firstRowId" : 142,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\agent.model.json",
+                              "index" : 0,
+                              "firstRowId" : 142,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\anthropic.model.json",
+                              "index" : 0,
+                              "firstRowId" : 143,
+                              "rowCount" : 6,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1*5",
+                                "columnNumbers" : "A=9*6"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\anthropic.model.json",
+                              "index" : 1,
+                              "firstRowId" : 149,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=23",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\builtins.model.json",
+                              "index" : 0,
+                              "firstRowId" : 150,
+                              "rowCount" : 244,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=10+1*243",
+                                "columnNumbers" : "A=9*244"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 0,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 1,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "barrierModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 2,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "barrierGuardModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 3,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 4,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "neutralModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 5,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 6,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeVariableModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\empty.model.json",
+                              "index" : 7,
+                              "firstRowId" : 394,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\data\\internal\\subclass-capture\\ALL.model.json",
+                              "index" : 0,
+                              "firstRowId" : 394,
+                              "rowCount" : 58275,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=10+1*58274",
+                                "columnNumbers" : "A=9*58275"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\fastmcp.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 58669,
+                              "rowCount" : 5,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1+2+1*2",
+                                "columnNumbers" : "A=9*5"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\fastmcp.model.yml",
+                              "index" : 1,
+                              "firstRowId" : 58674,
+                              "rowCount" : 2,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=21+1",
+                                "columnNumbers" : "A=9*2"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\lxml.model.json",
+                              "index" : 0,
+                              "firstRowId" : 58676,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\mcp.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 58677,
+                              "rowCount" : 5,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=10+1*2+2+1",
+                                "columnNumbers" : "A=9*5"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\mcp.model.yml",
+                              "index" : 1,
+                              "firstRowId" : 58682,
+                              "rowCount" : 3,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=22+1*2",
+                                "columnNumbers" : "A=9*3"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\openai.model.json",
+                              "index" : 0,
+                              "firstRowId" : 58685,
+                              "rowCount" : 4,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9+1*3",
+                                "columnNumbers" : "A=9*4"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\openai.model.json",
+                              "index" : 1,
+                              "firstRowId" : 58689,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=21",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmle\\python\\frameworks\\xml.model.json",
+                              "index" : 0,
+                              "firstRowId" : 58690,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "threatModelConfiguration",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\threat-models\\1.1.2\\ext\\supported-threat-models.model.json",
+                              "index" : 0,
+                              "firstRowId" : 58691,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=9",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "threatModelGrouping",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\threat-models\\1.1.2\\ext\\threat-model-grouping.model.json",
+                              "index" : 0,
+                              "firstRowId" : 58692,
+                              "rowCount" : 16,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=10+3+1+3+1*5+3+1+5+1*3+3",
+                                "columnNumbers" : "A=9*16"
+                              }
+                            },
+                            {
+                              "predicate" : "restrictAlertsTo",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\util\\2.0.49\\ext\\default-alert-filter.json",
+                              "index" : 0,
+                              "firstRowId" : 58708,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "restrictAlertsToExactLocation",
+                              "file" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\util\\2.0.49\\ext\\default-alert-filter.json",
+                              "index" : 1,
+                              "firstRowId" : 58708,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            }
+                          ]
+                        },
+                        "threatModels" : {
+                          "C:\\Users\\jojua\\OneDrive\\Documentos\\Proyectos 7°\\Seguridad informatica\\codeql-custom-queries-python" : {
+                            "extensions" : [
+                              {
+                                "data" : [ ],
+                                "addsTo" : {
+                                  "extensible" : "threatModelConfiguration",
+                                  "checkPresence" : true,
+                                  "packName" : "codeql/threat-models"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "extensionPacks" : [ ]
+                      }
+[2026-11-22 11:24:08] [PROGRESS] execute queries> Finished resolving data extensions.
+[2026-11-22 11:24:09] [SPAMMY] execute queries> Selected JGit Git client for C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python because the repository uses SHA-1 object format.
+[2026-11-22 11:24:09] [PROGRESS] execute queries> Merging data extensions.
+[2026-11-22 11:24:09] [PROGRESS] execute queries> Finished merging data extensions.
+[2026-11-22 11:24:09] Calling plumbing command: codeql resolve library-paths --qlconfig-file=C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\qlconfig.yml -- C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:24:09] [DETAILS] resolve library-paths> Resolving query at normalized path C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql.
+[2026-11-22 11:24:09] [DETAILS] resolve library-paths> Found enclosing pack 'codeql-custom-queries-python' at C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python.
+[2026-11-22 11:24:09] [DETAILS] resolve library-paths> Adding compilation cache at C:\Users\jojua\.codeql\compile-cache.
+[2026-11-22 11:24:09] [DETAILS] resolve library-paths> Resolving library dependencies from C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\qlpack.yml.
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql-custom-queries-python: not 0.0.1 {root: codeql-custom-queries-python@0.0.1}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql-custom-queries-python: 0.0.1 {codeql-custom-queries-python: not 0.0.1 {root: codeql-custom-queries-python@0.0.1}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql-custom-queries-python: * [*], codeql/python-all: not * [*] {dependency: codeql-custom-queries-python@* [*] requires codeql/python-all@*}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 1] codeql-custom-queries-python: 0.0.1
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/python-all: * [*] {codeql-custom-queries-python: * [*], codeql/python-all: not * [*] {dependency: codeql-custom-queries-python@* [*] requires codeql/python-all@*}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/concepts: not * [*] {dependency: codeql/python-all@* [*] requires codeql/concepts@0.0.36}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/dataflow: not * [*] {dependency: codeql/python-all@* [*] requires codeql/dataflow@2.1.18}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/mad: not * [*] {dependency: codeql/python-all@* [*] requires codeql/mad@1.0.62}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/regex: not * [*] {dependency: codeql/python-all@* [*] requires codeql/regex@1.0.62}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/threat-models: not * [*] {dependency: codeql/python-all@* [*] requires codeql/threat-models@1.1.2}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/tutorial: not * [*] {dependency: codeql/python-all@* [*] requires codeql/tutorial@1.0.62}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/util: not * [*] {dependency: codeql/python-all@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/xml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/xml@1.0.62}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/yaml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/yaml@1.0.62}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 2] codeql/python-all: 7.2.10
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/yaml: * [*] {codeql/python-all: * [*], codeql/yaml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/yaml@1.0.62}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/xml: * [*] {codeql/python-all: * [*], codeql/xml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/xml@1.0.62}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/util: * [*] {codeql/python-all: * [*], codeql/util: not * [*] {dependency: codeql/python-all@* [*] requires codeql/util@2.0.49}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/tutorial: * [*] {codeql/python-all: * [*], codeql/tutorial: not * [*] {dependency: codeql/python-all@* [*] requires codeql/tutorial@1.0.62}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/threat-models: * [*] {codeql/python-all: * [*], codeql/threat-models: not * [*] {dependency: codeql/python-all@* [*] requires codeql/threat-models@1.1.2}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/regex: * [*] {codeql/python-all: * [*], codeql/regex: not * [*] {dependency: codeql/python-all@* [*] requires codeql/regex@1.0.62}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/mad: * [*] {codeql/python-all: * [*], codeql/mad: not * [*] {dependency: codeql/python-all@* [*] requires codeql/mad@1.0.62}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/dataflow: * [*] {codeql/python-all: * [*], codeql/dataflow: not * [*] {dependency: codeql/python-all@* [*] requires codeql/dataflow@2.1.18}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/concepts: * [*] {codeql/python-all: * [*], codeql/concepts: not * [*] {dependency: codeql/python-all@* [*] requires codeql/concepts@0.0.36}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/concepts: * [*], codeql/dataflow: not * [*] {dependency: codeql/concepts@* [*] requires codeql/dataflow@2.1.18}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/concepts: * [*], codeql/util: not * [*] {dependency: codeql/concepts@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 3] codeql/concepts: 0.0.36
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/controlflow: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/controlflow@2.0.46}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/ssa: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/ssa@2.0.38}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/typetracking: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/typetracking@2.0.46}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/util: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 4] codeql/dataflow: 2.1.18
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/typetracking: * [*] {codeql/dataflow: * [*], codeql/typetracking: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/typetracking@2.0.46}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/ssa: * [*] {codeql/dataflow: * [*], codeql/ssa: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/ssa@2.0.38}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DERIVATION] codeql/controlflow: * [*] {codeql/dataflow: * [*], codeql/controlflow: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/controlflow@2.0.46}}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/controlflow: * [*], codeql/util: not * [*] {dependency: codeql/controlflow@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 5] codeql/controlflow: 2.0.46
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/mad: * [*], codeql/dataflow: not * [*] {dependency: codeql/mad@* [*] requires codeql/dataflow@2.1.18}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/mad: * [*], codeql/util: not * [*] {dependency: codeql/mad@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 6] codeql/mad: 1.0.62
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/regex: * [*], codeql/util: not * [*] {dependency: codeql/regex@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 7] codeql/regex: 1.0.62
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/ssa: * [*], codeql/controlflow: not * [*] {dependency: codeql/ssa@* [*] requires codeql/controlflow@2.0.46}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/ssa: * [*], codeql/util: not * [*] {dependency: codeql/ssa@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 8] codeql/ssa: 2.0.38
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 9] codeql/threat-models: 1.1.2
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 10] codeql/tutorial: 1.0.62
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/typetracking: * [*], codeql/util: not * [*] {dependency: codeql/typetracking@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 11] codeql/typetracking: 2.0.46
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 12] codeql/util: 2.0.49
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [INCOMPATIBILITY] codeql/xml: * [*], codeql/util: not * [*] {dependency: codeql/xml@* [*] requires codeql/util@2.0.49}
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 13] codeql/xml: 1.0.62
+[2026-11-22 11:24:09] [SPAMMY] resolve library-paths> [DECISION 14] codeql/yaml: 1.0.62
+[2026-11-22 11:24:09] [DETAILS] resolve library-paths> QL pack dependencies for C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python resolved OK.
+[2026-11-22 11:24:09] [DETAILS] resolve library-paths> Found dbscheme through QL packs: C:\Users\jojua\.codeql\packages\codeql\python-all\7.2.10\semmlecode.python.dbscheme.
+[2026-11-22 11:24:09] Plumbing command codeql resolve library-paths completed:
+                      {
+                        "C:\\Users\\jojua\\OneDrive\\Documentos\\Proyectos 7°\\Seguridad informatica\\codeql-custom-queries-python\\example.ql" : {
+                          "libraryPath" : [
+                            "C:\\Users\\jojua\\OneDrive\\Documentos\\Proyectos 7°\\Seguridad informatica\\codeql-custom-queries-python",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\concepts\\0.0.36",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\dataflow\\2.1.18",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\controlflow\\2.0.46",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\mad\\1.0.62",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\regex\\1.0.62",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\ssa\\2.0.38",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\threat-models\\1.1.2",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\tutorial\\1.0.62",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\typetracking\\2.0.46",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\util\\2.0.49",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\xml\\1.0.62",
+                            "C:\\Users\\jojua\\.codeql\\packages\\codeql\\yaml\\1.0.62"
+                          ],
+                          "dbscheme" : "C:\\Users\\jojua\\.codeql\\packages\\codeql\\python-all\\7.2.10\\semmlecode.python.dbscheme",
+                          "compilationCache" : [
+                            "C:\\Users\\jojua\\.codeql\\compile-cache"
+                          ],
+                          "relativeName" : "codeql-custom-queries-python\\example.ql",
+                          "qlPackName" : "codeql-custom-queries-python"
+                        }
+                      }
+[2026-11-22 11:24:09] [WARN] execute queries> Not caching stages during query-loading, since max heap size is only 1800 MB.
+[2026-11-22 11:24:09] [PROGRESS] execute queries> Compiling query plan for C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql.
+[2026-11-22 11:24:09] [DETAILS] execute queries> Resolving imports for C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql.
+[2026-11-22 11:24:10] Resolved file set for C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql hashes to 3fa70030adf7268e2ac2ea2ac9c244ea.
+[2026-11-22 11:24:10] [DETAILS] execute queries> Checking QL for C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql.
+[2026-11-22 11:24:10] Stale frontend caches are invalidated based on import graph reachability.
+[2026-11-22 11:24:10] ExternalModuleBindingPass ...
+[2026-11-22 11:24:10] ExternalModuleBindingPass time: 00:00.516
+[2026-11-22 11:24:10] CollectInstantiationsPass ...
+[2026-11-22 11:24:11] CollectInstantiationsPass time: 00:00.196
+[2026-11-22 11:24:11] Ql checks ...
+[2026-11-22 11:24:12] Ql checks time: 00:01.727
+[2026-11-22 11:24:16] Compilation pipeline
+[2026-11-22 11:24:17] Type Inference ...
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: Best number of iterations,Maximum number of runs,Number of BDD variables,Size of BDD for typefacts
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,1,1
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,0,0
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,0,0
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,118,160
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,1,1
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,0,0
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,345,419
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,0,0
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,25,25
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,8,8
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,586,87840
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,13,13
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,11,15
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,5,5
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,8,8
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,5,5
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,7,7
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,10,10
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,2,2
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,2,2
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,11,13
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,11,12
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,13,18
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,7,9
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,4,5
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,2,2
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,2,2
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,2,2
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,10,10
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,9,12
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,54,54
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,19,19
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,49,70
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,6,7
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,5,6
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,9,15
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,4
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,5,5
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,2,2
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,2,2
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,2,2
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,1,1
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,1,1
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,1,1
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,4,5
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,4
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,7,7
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,4,5
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,4
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,4
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,4,5
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,4
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,4,5
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,4
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,4
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,10,11
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,5,5
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,14,14
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,7,9
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,42,53
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,2,2
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,3,3
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,6,6
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,4,4
+[2026-11-22 11:24:17] CSV_TYPE_HIERARCHY: 0,0,5,5
+[2026-11-22 11:24:17] Type Inference time: 00:00.761
+[2026-11-22 11:24:18] [DETAILS] execute queries> Optimizing C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql.
+[2026-11-22 11:24:18] Processing compilation pipeline
+[2026-11-22 11:24:18] Started compiling a query
+[2026-11-22 11:24:18] Initialising compiler...
+[2026-11-22 11:24:18] 	 ... compiler initialised
+[2026-11-22 11:24:18] About to start query optimisation
+[2026-11-22 11:24:18] Compilation cache hit - skipping compilation.
+[2026-11-22 11:24:18] Compilation cache hit - skipping compilation.
+[2026-11-22 11:24:18] Compilation cache miss for f829c82dc71dcf38f99385a7ffca7a9d.
+[2026-11-22 11:24:19] Stored compiled program for f829c82dc71dcf38f99385a7ffca7a9d.
+[2026-11-22 11:24:19] CSV_COMPILATION: NONE,MISC,RA_TRANSLATION,OPTIMISATIONS
+[2026-11-22 11:24:19] CSV_COMPILATION: 107,151,138,572
+[2026-11-22 11:24:19] [SPAMMY] execute queries> No database upgrade/downgrade needed for C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:24:19] [PROGRESS] execute queries> [1/1 comp 9.8s] Compiled C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql.
+[2026-11-22 11:24:19] [PROGRESS] execute queries> Starting evaluation of codeql-custom-queries-python\example.ql.
+[2026-11-22 11:24:19] Starting evaluation of C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:24:19] (0s) Start query execution
+[2026-11-22 11:24:19] (0s) Beginning execution of C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_AstExtended::AstNode.getLocation/0#dispred#6b4dcb62/2@389a43u0 with 5442 rows and digest 313547vm5qcq6b0c5qacmv6kt1e.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_Files::Impl::Container.splitAbsolutePath/2#dispred#324a3985/3@c992f399 with 250 rows and digest 48f4bbi8tqfkbcg8ocn5an01jm8.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_Module::moduleNameFromFile/1#a01d5f51/2@e5aef9lf with 73 rows and digest 33a205l50chs4utug1ishqljdj8.
+[2026-11-22 11:24:19] (0s)  >>> First-level cache hit cached_Import::ImportStar.getModuleExpr/0#dispred#8ab9ce73/2@9212cahk with empty relation.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_Exprs::Expr.toString/0#dispred#7435dfcd/2@149662k3 with 4184 rows and digest 25678190ue9bjaslkn6ajgtvdm7.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_SsaDefinitions::SsaSource::with_definition/2#e1888ceb/2@2861f12c with 2 rows and digest 6b22a606oqtil19mt7aki3m7ikb.
+[2026-11-22 11:24:19] (0s)  >>> First-level cache hit cached_SsaDefinitions::SsaSource::test_refinement/3#2cbdf557/3@69bedbks with empty relation.
+[2026-11-22 11:24:19] (0s)  >>> First-level cache hit cached_SsaDefinitions::SsaSource::pattern_capture_definition/2#77b3ae42/2@65563fls with empty relation.
+[2026-11-22 11:24:19] (0s)  >>> First-level cache hit cached_SsaDefinitions::SsaSource::pattern_alias_definition/2#e55586af/2@bcc18bfl with empty relation.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_SsaDefinitions::SsaSource::parameter_definition/2#40b2fede/2@9304ca4m with 115 rows and digest 2c4c436qj5di8hlu7d6nrjmiola.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_SsaDefinitions::SsaSource::multi_assignment_definition/4#1d17889e/4@9ce6c91v with 4 rows and digest 380312or0thvsi5uh45a9fc6obe.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_SsaDefinitions::SsaSource::method_call_refinement/3#3634d2a9/3@6bf8399m with 166 rows and digest adf5b915c2q9otcitek0gqrcd0a.
+[2026-11-22 11:24:19] (0s)  >>> First-level cache hit cached_SsaDefinitions::SsaSource::init_module_submodule_defn/2#64b1af7d/2@6a11efai with empty relation.
+[2026-11-22 11:24:19] (0s)  >>> First-level cache hit cached_SsaDefinitions::SsaSource::import_star_refinement/3#1675f8e2/3@a336ad47 with empty relation.
+[2026-11-22 11:24:19] (0s)  >>> First-level cache hit cached_SsaDefinitions::SsaSource::exception_group_capture/2#d53f492d/2@abf930fc with empty relation.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_SsaDefinitions::SsaSource::exception_capture/2#fd0779df/2@f70b8c4r with 7 rows and digest 489ff9aq3aak3guil5vse4q0bk7.
+[2026-11-22 11:24:19] (0s)  >>> First-level cache hit cached_SsaDefinitions::SsaSource::deletion_definition/2#e74a17e3/2@2c1e7881 with empty relation.
+[2026-11-22 11:24:19] (0s)  >>> First-level cache hit cached_SsaDefinitions::SsaSource::attribute_deletion_refinement/3#7de1bd7a/3@fda0adp7 with empty relation.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_SsaDefinitions::SsaSource::attribute_assignment_refinement/3#5f777592/3@a3892bot with 2 rows and digest 0df338k8uk12npmt4p58cqonkff.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_SsaDefinitions::SsaSource::assignment_definition/3#a5ba4d99/3@57e8fcve with 568 rows and digest e9fe7ambtbnm0vm98otl8pjai60.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_SsaDefinitions::SsaSource::argument_refinement/3#615fb3a9/3@8d683e2t with 111 rows and digest 9131f1p7s298firkbtgef8ee0g5.
+[2026-11-22 11:24:19] (0s)  >>> Full cache hit cached_SsaCompute::SsaComputeImpl::variableUse/4#da62dc30/4@c4051ekj with 3127 rows and digest 97678cjls6nlkai45fv29rlsaq4.
+[2026-11-22 11:24:20] (0s)  >>> Full cache hit cached_SsaCompute::SsaComputeImpl::variableRefine/4#b20a3c26/4@7b65davk with 279 rows and digest 0ac8f97gl473nusd7gtjtliakt0.
+[2026-11-22 11:24:20] (0s)  >>> Full cache hit cached_SsaCompute::SsaComputeImpl::variableDefine/4#79261f91/4@c7668aa3 with 1559 rows and digest 8a04b4qoe9oduiga22fi1o91vke.
+[2026-11-22 11:24:20] (0s)  >>> Full cache hit cached_SsaCompute::SsaComputeImpl::variableDef/4#38b3ef7e/4@22896d19 with 1838 rows and digest d363fffd0erlbrdli4ovb80ms9c.
+[2026-11-22 11:24:20] (0s)  >>> Full cache hit cached_SsaCompute::SsaComputeImpl::ssaDefReachesUseWithinBlock/4#87a91e15/4@355f9f49 with 2194 rows and digest f32e40c9j5lvh6042voh9cb0ad2.
+[2026-11-22 11:24:20] (0s)  >>> Full cache hit cached_SsaCompute::SsaComputeImpl::ssaDefReachesRank/4#f19c6fee/4@ef3fe7t8 with 4015 rows and digest 8cb8bb5gj7t3dfg0c30p4f2qc67.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::SsaComputeImpl::ssaDef/2#1ca5a11b/2@839bbevn with 1555 rows and digest b6686584f532eu4osl93dvtktp5.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::SsaComputeImpl::lastRank/2#6cfcb19d/3@901bb85e with 2261 rows and digest 30dc2a5s22etdv60r0a6lut8tta.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::SsaComputeImpl::defUseRank/4#782a2f48/4@01f35es2 with 4965 rows and digest 9d3694eqtrngnnbmoo5rna9cnv9.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::SsaComputeImpl::defRank/4#f608ea69/4@2903867i with 1838 rows and digest dd4f0eamu45dfosmof626lechie.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::SsaDefinitions::reachesUse/4#216dc4f6/4@79f75586 with 2818 rows and digest 6b1fb8la6khjrk4m207jojs7ma6.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::SsaDefinitions::reachesExit/3#a534505a/3@7fb18acq with 982 rows and digest 647976l8v5vrp8onk0jfuk2r7t5.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::SsaDefinitions::reachesEndOfBlock/4#214bd902/4@e1e0cddi with 5781 rows and digest 8c83a78s546o4br17hj9r8m60c1.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::Liveness::liveAtExit/2#b6aa63f4/2@2f099dbh with 6714 rows and digest b40ebee134i5bu764pefht604v0.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::Liveness::liveAtEntry/2#bab3ea7c/2@547472k0 with 6778 rows and digest c0f2635i1gp4r9t923cutma9dd5.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::EssaDefinitions::variableUpdate/5#c42159b9/5@edc26bgi with 1349 rows and digest 93f9deoi0msocef0i397hggpuo7.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::EssaDefinitions::variableRefinement/5#4e891107/5@b3b96aih with 239 rows and digest 1a3ea2qb69rnjvnecmfmreseu97.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::EssaDefinitions::variableDefinition/5#32b5d84f/5@24045e5c with 1110 rows and digest 1b9e73adcmpcuu7rpcn0rh1a595.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::EssaDefinitions::piNode/3#b1917f93/3@a8e5302n with 214 rows and digest aa6b25pp0qr350vn14ge14c6ll0.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::EssaDefinitions::phiNode/2#4864b30d/2@3c9e66p4 with 237 rows and digest ee37calddom6fhvo9sfdj5dt8me.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::AdjacentUses::variableSourceUse/4#4525ef19/4@114bcdov with 1131 rows and digest 1aac14ce5lvd6tge5o9bh14btm4.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::AdjacentUses::useOfDef/2#16a7ee50/2@217b91m1 with 925 rows and digest 4f7383rt56d4quj2rd4519oldrd.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::AdjacentUses::firstUse/2#ca053ce0/2@06042deq with 592 rows and digest 28e68f6dq72q3t3mla1iq1shise.
+[2026-11-22 11:24:20] (1s)  >>> Full cache hit cached_SsaCompute::AdjacentUses::definesAt/4#68130204/4@9e51f9ne with 1347 rows and digest daa36broairc75dbvjteik4e594.
+[2026-11-22 11:24:21] (1s)  >>> Full cache hit cached_SsaCompute::AdjacentUses::defSourceUseRank/4#ebad7bcb/4@c289cfdn with 2690 rows and digest 49f231lu4bl0igtf6abqj8t7b1e.
+[2026-11-22 11:24:21] (1s)  >>> Full cache hit cached_SsaCompute::AdjacentUses::adjacentVarRefs/5#de1f7cd5/5@ca881fal with 1679 rows and digest 64582dd3rv0vsssg43o60nhqsq2.
+[2026-11-22 11:24:21] (1s)  >>> Full cache hit cached_SsaCompute::AdjacentUses::adjacentUseUseSameVar/2#2eafd7db/2@3b3ea8ph with 538 rows and digest 6ff56e97cqresil0v5g3cu4egf9.
+[2026-11-22 11:24:21] (1s)  >>> Full cache hit cached_SsaCompute::AdjacentUses::adjacentUseUse/2#c094915e/2@9e4506ba with 538 rows and digest 6ff56e97cqresil0v5g3cu4egf9.
+[2026-11-22 11:24:21] (1s)  >>> Full cache hit cached_Flow::SequenceNode.getElement/1#dispred#4cc4068f/3@cbb05al2 with 143 rows and digest 8bc96c0giecis0onevrth3qvjoa.
+[2026-11-22 11:24:21] (1s)  >>> Full cache hit cached_Flow::DefinitionNode#e8809c3b/1@fcb8f0c7 with 597 rows and digest f9c5596rnsr88psrhhss8gpflbd.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_Flow::ControlFlowNode.toString/0#dispred#e1af144b/2@66f53fd9 with 5008 rows and digest 3004e5uvbe7l937kotcm2m817h7.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_Flow::ControlFlowNode.getScope/0#dispred#b061daac/2@f2de3f1g with 5008 rows and digest 6ee236ch5gir4lo5bl11h2bs3j4.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_#Flow::BasicBlock.getASuccessor/0#dispred#7249dd96Plus/2@4ae642b8 with 7645 rows and digest 80fe645e0rgfo46njkd6dgc3p82.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_Flow::BasicBlock.strictlyDominates/1#dispred#65ae2ca3/2@40c1c68m with 4491 rows and digest 26aee60o79bmjiuojetahkh3lnc.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_Flow::BasicBlock.getImmediateDominator/0#dispred#0f15e8ec/2@408ca88v with 468 rows and digest 610370khvf31l22dgbgcscl55sd.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_Flow::BasicBlock.getASuccessor/0#dispred#7249dd96/2@debdc7ao with 935 rows and digest 896aaa8b88i9hk83f1055vi19qa.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_Essa::TPhiFunction#dfb6fe3b/3@ea558aq9 with 237 rows and digest 0f7c5b9h21pv1du2lrok20e7v72.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_Essa::TEssaNodeRefinement#8de2de42/4@25de2e0k with 239 rows and digest 8443119aa2ocjf9gi2e7p261ava.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_Essa::TEssaNodeDefinition#96e9ebfe/4@de863ceg with 1110 rows and digest 5edebeonovot898asba09qd0eo1.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_Essa::TEssaEdgeDefinition#be4738bc/4@598772h5 with 214 rows and digest 71edc55fi0qj4in8bdd0i3uidm4.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_Essa::TEssaDefinition#4c062f56/1@46c38ar1 with 1800 rows and digest ece75cr5lpibdn927901o0shled.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_Essa::PhiFunction.getInput/1#dispred#f797e1b9/3@650a73vd with 1790 rows and digest 55e1bc7dnktrtjuetm2r9enn6ub.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_CachedStages::Stages::AST::ref/0#e52d92b5/0@c876115v with 1 rows and digest ac90f0ei322hhreshlvdl215c38.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_CachedStages::Stages::AST::backref/0#dddb3000/0@a80d27a0 with 1 rows and digest ac90f0ei322hhreshlvdl215c38.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_AstExtended::AstNode.getParentNode/0#dispred#c159e3ee/2@b8c154e0 with 5614 rows and digest eaacd6plo86373ono13dea0vcae.
+[2026-11-22 11:24:21] (2s)  >>> Full cache hit cached_AstExtended::AstNode.getAChildNode/0#dispred#a130356d/2@3bfc05cm with 5614 rows and digest 2311aen21m7o46b3u8369qvqvl9.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_exprs/4@62fb455g with 4184 rows and digest ef85cduk79ov5mhok5r6kgoe234.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate py_exprs_10#join_rhs/2@073ac12u
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_exprs_10#join_rhs/2@073ac12u with 4184 rows and digest 6fe47arhgtfum6uu3tg4vtj8ip5.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate py_exprs_230#join_rhs/3@bbf66b9g
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_exprs_230#join_rhs/3@bbf66b9g with 4184 rows and digest ab7bdenbbhuv63cjj44gu3v3eke.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate AstGenerated::Call_.getFunc/0#dispred#9f0e5cfd/2@3f4718o2
+[2026-11-22 11:24:21] (2s)  >>> Created relation AstGenerated::Call_.getFunc/0#dispred#9f0e5cfd/2@3f4718o2 with 423 rows and digest c3283fnsf9mcevkj6cjd2m75vl3.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate #AstGenerated::Call_.getFunc/0#dispred#9f0e5cfdMerge_10#join_rhs/2@4c047411
+[2026-11-22 11:24:21] (2s)  >>> Created relation #AstGenerated::Call_.getFunc/0#dispred#9f0e5cfdMerge_10#join_rhs/2@4c047411 with 423 rows and digest 8074c3ar92o4bii8fb1gahb2t7c.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_strs/3@35cd6b34 with 2245 rows and digest e32de8qtet41n4kr9amf7ed5m02.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate py_strs_120#join_rhs/3@bec877pd
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_strs_120#join_rhs/3@bec877pd with 2245 rows and digest 8d5e7ek2qt6s53ni6q9abot3k5a.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Exprs::Attribute.getName/0#dispred#439810f9/2@5022b133
+[2026-11-22 11:24:21] (2s)  >>> Created relation Exprs::Attribute.getName/0#dispred#439810f9/2@5022b133 with 363 rows and digest 5abbf6jc1i67o15ajipq6iiekh0.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate #Exprs::Attribute.getName/0#dispred#439810f9Merge_10#join_rhs/2@0ff64d5h
+[2026-11-22 11:24:21] (2s)  >>> Created relation #Exprs::Attribute.getName/0#dispred#439810f9Merge_10#join_rhs/2@0ff64d5h with 363 rows and digest fc59684on459333oroevmialutf.
+[2026-11-22 11:24:21] (2s)  >>> Created relation variable/3@5e1d40kq with 932 rows and digest d03a7a0oa5errkp44vg0jeqouo5.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_variables/2@62cd450b with 1923 rows and digest 510078tl45sioo4kpsque9d1408.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Exprs::Name.getId/0#dispred#4fa5460e/2@1c667ebq
+[2026-11-22 11:24:21] (2s)  >>> Created relation Exprs::Name.getId/0#dispred#4fa5460e/2@1c667ebq with 1923 rows and digest 92976f8r2r09l8f3kinburun9b7.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate #Exprs::Name.getId/0#dispred#4fa5460eMerge_10#join_rhs/2@3b6515rj
+[2026-11-22 11:24:21] (2s)  >>> Created relation #Exprs::Name.getId/0#dispred#4fa5460eMerge_10#join_rhs/2@3b6515rj with 1923 rows and digest 2e030fd4av9anpngv8pmjne4a9b.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate #select#cpe#1/1@21e729ht
+[2026-11-22 11:24:21] (2s)  >>> Created relation #select#cpe#1/1@21e729ht with 2 rows and digest 7ca59dg2vklpctq75h9unlphun8.
+[2026-11-22 11:24:21] (2s)  >>> Created relation folders/2@bad7d9u0 with 47 rows and digest 2073b6creftqibrmdukjv2r598a.
+[2026-11-22 11:24:21] (2s)  >>> Created relation files/2@ec93749g with 52 rows and digest 9c1a6cvs4umj5ejpd6g5kbu4eo6.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Files::Input::ContainerBase.getAbsolutePath/0#dispred#bb5aca3b/2@966d67vo
+[2026-11-22 11:24:21] (2s)  >>> Created relation Files::Input::ContainerBase.getAbsolutePath/0#dispred#bb5aca3b/2@966d67vo with 99 rows and digest 1393c5qbgk5kt0h7n7du87indpa.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_module_path/2@7a0f7599 with 79 rows and digest 57f0dals6kkf17mm2e2j7n2dja9.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate py_module_path_10#join_rhs/2@5a2bd62f
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_module_path_10#join_rhs/2@5a2bd62f with 79 rows and digest 3ccbd95fpof5sp5804ofio5dobb.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Module::Module.getFile/0#dispred#53eb9b1b/2@816ea0rg
+[2026-11-22 11:24:21] (2s)  >>> Created relation Module::Module.getFile/0#dispred#53eb9b1b/2@816ea0rg with 49 rows and digest ec37dflphang4j7hmv697e4u7jc.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Module::Module.getFile/0#dispred#53eb9b1b_0#antijoin_rhs/1@128cc0vj
+[2026-11-22 11:24:21] (2s)  >>> Created relation Module::Module.getFile/0#dispred#53eb9b1b_0#antijoin_rhs/1@128cc0vj with 49 rows and digest 0a4a5dittnnmg16el7llgl06pdd.
+[2026-11-22 11:24:21] (2s)  >>> Created relation locations_default/6@2b5cc3pr with 165 rows and digest 0c7a1en9qne8keot4gju5pkgsod.
+[2026-11-22 11:24:21] (2s)  >>> Created relation locations_ast/6@aba204da with 5442 rows and digest 64d325rrbraslo8p9jv36vhefme.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate locations_ast_102345#join_rhs/6@ba5e2d5g
+[2026-11-22 11:24:21] (2s)  >>> Created relation locations_ast_102345#join_rhs/6@ba5e2d5g with 5442 rows and digest a3b809hbtsnc74c6t029j0r51m6.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Files::Location.hasLocationInfo/5#dispred#143bb906/6@af7732rr
+[2026-11-22 11:24:21] (2s)  >>> Created relation Files::Location.hasLocationInfo/5#dispred#143bb906/6@af7732rr with 5607 rows and digest 537e05gs074j7pckr8ph54tmm19.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_type_parameters/4@a1fcadgi with 0 rows and digest THIS-RELATION-HAS-NO-TUPLES.
+[2026-11-22 11:24:21] (2s) Inferred that py_type_parameters_10#join_rhs/2@dc8dd6s9 is empty, due to py_type_parameters/4@a1fcadgi.
+[2026-11-22 11:24:21] (2s) Inferred that py_type_parameters_20#join_rhs/2@e9503ao7 is empty, due to py_type_parameters/4@a1fcadgi.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_comprehensions/3@5a5a332m with 0 rows and digest THIS-RELATION-HAS-NO-TUPLES.
+[2026-11-22 11:24:21] (2s) Inferred that AstExtended::Comprehension.getASubExpression/0#dispred#63af4970/2@8f912bbl is empty, due to py_comprehensions/3@5a5a332m.
+[2026-11-22 11:24:21] (2s) Inferred that AstGenerated::ListComp_.getAGenerator/0#dispred#0726485f/2@776433m6 is empty, due to py_comprehensions/3@5a5a332m.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_StringParts/3@40e65fbh with 0 rows and digest THIS-RELATION-HAS-NO-TUPLES.
+[2026-11-22 11:24:21] (2s) Inferred that py_StringParts_10#join_rhs/2@09edc2s7 is empty, due to py_StringParts/3@40e65fbh.
+[2026-11-22 11:24:21] (2s) Inferred that AstGenerated::Str_.getAnImplicitlyConcatenatedPart/0#dispred#08057c4a/2@b548ab4a is empty, due to py_StringParts_10#join_rhs/2@09edc2s7.
+[2026-11-22 11:24:21] (2s) Inferred that project#AstGenerated::Str_.getAnImplicitlyConcatenatedPart/0#dispred#08057c4a/1@fbc996q5 is empty, due to AstGenerated::Str_.getAnImplicitlyConcatenatedPart/0#dispred#08057c4a/2@b548ab4a.
+[2026-11-22 11:24:21] (2s) Inferred that Exprs::StringLiteral.isUnicode/0#dispred#64a81fc8#b/1@58084e81 is empty, due to project#AstGenerated::Str_.getAnImplicitlyConcatenatedPart/0#dispred#08057c4a/1@fbc996q5.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_patterns/4@5b268b2a with 0 rows and digest THIS-RELATION-HAS-NO-TUPLES.
+[2026-11-22 11:24:21] (2s) Inferred that py_patterns_20#join_rhs/2@063912q6 is empty, due to py_patterns/4@5b268b2a.
+[2026-11-22 11:24:21] (2s) Inferred that py_patterns_10#join_rhs/2@626962h6 is empty, due to py_patterns/4@5b268b2a.
+[2026-11-22 11:24:21] (2s) Inferred that py_patterns_230#join_rhs/3@54219et2 is empty, due to py_patterns/4@5b268b2a.
+[2026-11-22 11:24:21] (2s) Inferred that #AstExtended::AstNode.getAChildNode/0#dispred#a130356dPlus#fb#flipped/2@1f555wpc is empty, due to py_patterns/4@5b268b2a.
+[2026-11-22 11:24:21] (2s) Inferred that AstGenerated::PatternList_.getAnItem/0#dispred#3c725bc9/2@4e0113eh is empty, due to py_patterns_20#join_rhs/2@063912q6.
+[2026-11-22 11:24:21] (2s) Inferred that Patterns::MatchAsPattern.getAlias/0#dispred#766c9d3f/2@e01a224v is empty, due to py_patterns_10#join_rhs/2@626962h6.
+[2026-11-22 11:24:21] (2s) Inferred that Patterns::MatchCapturePattern.getVariable/0#dispred#1afb04d9/2@fac7a9lg is empty, due to py_patterns_10#join_rhs/2@626962h6.
+[2026-11-22 11:24:21] (2s) Inferred that #AstExtended::AstNode.getAChildNode/0#dispred#a130356dPlus#fb#flipped_10#join_rhs/2@388561hk is empty, due to #AstExtended::AstNode.getAChildNode/0#dispred#a130356dPlus#fb#flipped/2@1f555wpc.
+[2026-11-22 11:24:21] (2s) Inferred that SsaDefinitions::SsaSource::pattern_alias_definition/2#e55586af/2@9e79e0lo is empty, due to Patterns::MatchAsPattern.getAlias/0#dispred#766c9d3f/2@e01a224v.
+[2026-11-22 11:24:21] (2s) Inferred that SsaDefinitions::SsaSource::pattern_capture_definition/2#77b3ae42/2@de9ec5ao is empty, due to Patterns::MatchCapturePattern.getVariable/0#dispred#1afb04d9/2@fac7a9lg.
+[2026-11-22 11:24:21] (2s) Inferred that Patterns::Pattern.getCase/0#72a79c75/2@0910b8e1 is empty, due to #AstExtended::AstNode.getAChildNode/0#dispred#a130356dPlus#fb#flipped_10#join_rhs/2@388561hk.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_locations/2@d222f4l2 with 5282 rows and digest 409e50ga2u1fl2h2cs1etur5j38.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate py_locations_10#join_rhs/2@cad24bnc
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_locations_10#join_rhs/2@cad24bnc with 5282 rows and digest 0ef249k9acl30vo11sagfaedjl2.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_dict_items/4@f807ab0r with 319 rows and digest 5f5962qkjel2asn40cm7u8j9pe6.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate py_dict_items_10#join_rhs/2@1abaaa6d
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_dict_items_10#join_rhs/2@1abaaa6d with 319 rows and digest 5776fenvcund7pg9cidivs334ka.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_Functions/2@dc6e589f with 64 rows and digest 5c4b14bsib7mueaj1h2jga772q6.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_Classes/2@2777c63f with 17 rows and digest b1c6a8ekd86rauab6v8ceoiboo4.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_Modules/1@3e58c00b with 79 rows and digest 51b2ba2jl5lbsv4mp3lmvt15ova.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_stmts/4@93720efi with 779 rows and digest fadb26h60nu0arj6tjgkhpnjhea.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Exprs::Expr.getLocation/0#dispred#c128155b/2@d10f96ct
+[2026-11-22 11:24:21] (2s)  >>> Created relation Exprs::Expr.getLocation/0#dispred#c128155b/2@d10f96ct with 4184 rows and digest ecbd32sn2mhv9l0qm0g57kr0jrd.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate _#AstExtended::AstNode.getLocation/0#dispred#6b4dcb62Merge_#select#cpe#1#shared/2@718baeq0
+[2026-11-22 11:24:21] (2s)  >>> Created relation _#AstExtended::AstNode.getLocation/0#dispred#6b4dcb62Merge_#select#cpe#1#shared/2@718baeq0 with 2 rows and digest ce9071pa283uk0jftb0h5hbki56.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate _#AstGenerated::Expr_.getLocation/0#dispred#3637884cMerge_#select#cpe#1#shared/2@dca9bcjl
+[2026-11-22 11:24:21] (2s)  >>> Created relation _#AstGenerated::Expr_.getLocation/0#dispred#3637884cMerge_#select#cpe#1#shared/2@dca9bcjl with 2 rows and digest ce9071pa283uk0jftb0h5hbki56.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate project##Files::Location.hasLocationInfo/5#dispred#143bb906Merge/1@8f0a749c
+[2026-11-22 11:24:21] (2s)  >>> Created relation project##Files::Location.hasLocationInfo/5#dispred#143bb906Merge/1@8f0a749c with 5607 rows and digest 3c30d3iiahud6o3td1gmna7usrc.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate __#AstExtended::AstNode.getLocation/0#dispred#6b4dcb62Merge_#select#cpe#1#shared__#AstGenerated::Exp__#antijoin_rhs/2@1e2b9d3d
+[2026-11-22 11:24:21] (2s)  >>> Created relation __#AstExtended::AstNode.getLocation/0#dispred#6b4dcb62Merge_#select#cpe#1#shared__#AstGenerated::Exp__#antijoin_rhs/2@1e2b9d3d with 2 rows and digest cc1f2dngrr1mn8o9godij7iub5a.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate _#select#cpe#1___#AstExtended::AstNode.getLocation/0#dispred#6b4dcb62Merge_#select#cpe#1#shared__#As__#shared/2@321eeeap
+[2026-11-22 11:24:21] (2s)  >>> Created relation _#select#cpe#1___#AstExtended::AstNode.getLocation/0#dispred#6b4dcb62Merge_#select#cpe#1#shared__#As__#shared/2@321eeeap with 0 rows and digest THIS-RELATION-HAS-NO-TUPLES.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate _#Files::Location.hasLocationInfo/5#dispred#143bb906Merge__#AstExtended::AstNode.getLocation/0#dispr__#shared/6@2b1383bd
+[2026-11-22 11:24:21] (2s)  >>> Created relation _#Files::Location.hasLocationInfo/5#dispred#143bb906Merge__#AstExtended::AstNode.getLocation/0#dispr__#shared/6@2b1383bd with 2 rows and digest 640481od1oc3o82p3kpi5bd09g7.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Files::Impl::Container.splitAbsolutePath/2#dispred#324a3985_021#join_rhs/3@9a865792
+[2026-11-22 11:24:21] (2s)  >>> Created relation Files::Impl::Container.splitAbsolutePath/2#dispred#324a3985_021#join_rhs/3@9a865792 with 250 rows and digest 22bdf1hmer5jkb57lt6g1e37sa5.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Module::Module.isPackage/0#dispred#a8679d5f/1@9131c737
+[2026-11-22 11:24:21] (2s)  >>> Created relation Module::Module.isPackage/0#dispred#a8679d5f/1@9131c737 with 30 rows and digest 788211iopo3e7u4eaqqltg91fg7.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate AstGenerated::Module_.getName/0#2ccd625a/2@38f91ee0
+[2026-11-22 11:24:21] (2s)  >>> Created relation AstGenerated::Module_.getName/0#2ccd625a/2@38f91ee0 with 0 rows and digest THIS-RELATION-HAS-NO-TUPLES.
+[2026-11-22 11:24:21] (2s) Inferred that AstGenerated::Module_.getName/0#2ccd625a_0#antijoin_rhs/1@a8f41596 is empty, due to AstGenerated::Module_.getName/0#2ccd625a/2@38f91ee0.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate py_stmts_10#join_rhs/2@97ec97cm
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_stmts_10#join_rhs/2@97ec97cm with 779 rows and digest 81a82f6gmcte0dvrckg6aghkmn5.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Module::Module.getName/0#dispred#45a481b3/2@7cdbd8ae
+[2026-11-22 11:24:21] (2s)  >>> Created relation Module::Module.getName/0#dispred#45a481b3/2@7cdbd8ae with 73 rows and digest b47edeu58pl3df58bfqpdhecob3.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate project#Module::Module.getName/0#dispred#45a481b3/1@db672fcb
+[2026-11-22 11:24:21] (2s)  >>> Created relation project#Module::Module.getName/0#dispred#45a481b3/1@db672fcb with 73 rows and digest 5659e4nrt5vh87n3mkhd0qugio7.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate AstGenerated::Module_.getKind/0#dd90ac6f/2@95377982
+[2026-11-22 11:24:21] (2s)  >>> Created relation AstGenerated::Module_.getKind/0#dd90ac6f/2@95377982 with 0 rows and digest THIS-RELATION-HAS-NO-TUPLES.
+[2026-11-22 11:24:21] (2s) Inferred that AstGenerated::Module_.getKind/0#dd90ac6f_0#antijoin_rhs/1@a84c4ek9 is empty, due to AstGenerated::Module_.getKind/0#dd90ac6f/2@95377982.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Module::Module.getKind/0#dispred#ccc4de3e/2@2d81416l
+[2026-11-22 11:24:21] (2s)  >>> Created relation Module::Module.getKind/0#dispred#ccc4de3e/2@2d81416l with 79 rows and digest 4408ddaauf1qhtlm57l4scqf150.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate project##AstGenerated::Expr_.toString/0#dispred#1b30a3e5Merge/1@50bb4edg
+[2026-11-22 11:24:21] (2s)  >>> Created relation project##AstGenerated::Expr_.toString/0#dispred#1b30a3e5Merge/1@50bb4edg with 4184 rows and digest c54351egukrl66e8d9o55iqjmrd.
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_expr_lists/3@1b5e391t with 839 rows and digest 3f3013lvvrq9sc7951idd4078ka.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate py_expr_lists_120#join_rhs/3@3304a2u1
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_expr_lists_120#join_rhs/3@3304a2u1 with 839 rows and digest 11572fs81qdmfmfuh40sagnfvo6.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate py_exprs_203#join_rhs/3@0e8aa5mo
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_exprs_203#join_rhs/3@0e8aa5mo with 4184 rows and digest 72a99atutirakbsalbou9u9ad63.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate AstGenerated::Call_.getPositionalArg/1#dispred#16c46df7#ffb/3@a4dc08h1
+[2026-11-22 11:24:21] (2s)  >>> Created relation AstGenerated::Call_.getPositionalArg/1#dispred#16c46df7#ffb/3@a4dc08h1 with 374 rows and digest b89f35sb8ikivg59vhi44bi4vr7.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate _py_exprs_10#join_rhs#antijoin_rhs#3/1@8754f207
+[2026-11-22 11:24:21] (2s)  >>> Created relation _py_exprs_10#join_rhs#antijoin_rhs#3/1@8754f207 with 1 rows and digest 46ba3aglo9a8a1jhj4m50odh9vb.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate _AstGenerated::Call_.getPositionalArg/1#dispred#16c46df7#ffb_py_exprs#antijoin_rhs/3@45e6d618
+[2026-11-22 11:24:21] (2s)  >>> Created relation _AstGenerated::Call_.getPositionalArg/1#dispred#16c46df7#ffb_py_exprs#antijoin_rhs/3@45e6d618 with 0 rows and digest THIS-RELATION-HAS-NO-TUPLES.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Exprs::Call.getArg/1#dispred#50c53eea#ffb/3@1505fcts
+[2026-11-22 11:24:21] (2s)  >>> Created relation Exprs::Call.getArg/1#dispred#50c53eea#ffb/3@1505fcts with 373 rows and digest 14a80avshq1053eivcfj99c45cf.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Exprs::Call.getArg/1#dispred#50c53eea#ffb_120#join_rhs/3@3628ddph
+[2026-11-22 11:24:21] (2s)  >>> Created relation Exprs::Call.getArg/1#dispred#50c53eea#ffb_120#join_rhs/3@3628ddph with 373 rows and digest ac756e1evjodmlffghmvurkk3d6.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Function::FunctionExpr.getADecoratorCall/0#062a6e2a/2@i1#0345bwbi (iteration 1)
+[2026-11-22 11:24:21] (2s) 			 - Function::FunctionExpr.getADecoratorCall/0#062a6e2a_delta has 14 rows (order for disjuncts: delta=0).
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Function::FunctionExpr.getADecoratorCall/0#062a6e2a/2@i2#0345bwbi (iteration 2)
+[2026-11-22 11:24:21] (2s) 			 - Function::FunctionExpr.getADecoratorCall/0#062a6e2a_delta has 4 rows (order for disjuncts: delta=<standard>).
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Function::FunctionExpr.getADecoratorCall/0#062a6e2a/2@i3#0345bwbi (iteration 3)
+[2026-11-22 11:24:21] (2s) Empty delta for Function::FunctionExpr.getADecoratorCall/0#062a6e2a_delta (order for disjuncts: delta=<standard>).
+[2026-11-22 11:24:21] (2s) Accumulating deltas
+[2026-11-22 11:24:21] (2s)  >>> Created relation Function::FunctionExpr.getADecoratorCall/0#062a6e2a/2@0345bwbi with 18 rows and digest c5ade587rab7idq73ibfbc2631d.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate project#Function::FunctionExpr.getADecoratorCall/0#062a6e2a/1@60d2c9ku
+[2026-11-22 11:24:21] (2s)  >>> Created relation project#Function::FunctionExpr.getADecoratorCall/0#062a6e2a/1@60d2c9ku with 18 rows and digest 836be956jenqg9vdu5na1sd5r2c.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Class::ClassExpr.getADecoratorCall/0#54df5696/2@i1#a74dawoo (iteration 1)
+[2026-11-22 11:24:21] (2s) Empty delta for Class::ClassExpr.getADecoratorCall/0#54df5696_delta (order for disjuncts: delta=0).
+[2026-11-22 11:24:21] (2s) Accumulating deltas
+[2026-11-22 11:24:21] (2s)  >>> Created relation Class::ClassExpr.getADecoratorCall/0#54df5696/2@a74dawoo with 0 rows and digest THIS-RELATION-HAS-NO-TUPLES.
+[2026-11-22 11:24:21] (2s) Inferred that project#Class::ClassExpr.getADecoratorCall/0#54df5696/1@bfdc9eiu is empty, due to Class::ClassExpr.getADecoratorCall/0#54df5696/2@a74dawoo.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate m#AstGenerated::Assign_.getValue/0#dispred#53d00b56#fb/1@69d0c1nn
+[2026-11-22 11:24:21] (2s)  >>> Created relation m#AstGenerated::Assign_.getValue/0#dispred#53d00b56#fb/1@69d0c1nn with 90 rows and digest df00d7ioc64dprshgkglq6vdg0d.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate py_exprs_032#join_rhs/3@dc21c4iv
+[2026-11-22 11:24:21] (2s)  >>> Created relation py_exprs_032#join_rhs/3@dc21c4iv with 4184 rows and digest 4252355or9uk1ko21q5sehh7r5b.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate AstGenerated::Assign_.getValue/0#dispred#53d00b56#fb/2@edbfc39h
+[2026-11-22 11:24:21] (2s)  >>> Created relation AstGenerated::Assign_.getValue/0#dispred#53d00b56#fb/2@edbfc39h with 72 rows and digest 0c91700qqg5oedau88mlj4r87r2.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate AstGenerated::Assign_.getValue/0#dispred#53d00b56#fb_10#join_rhs/2@48cc0eb7
+[2026-11-22 11:24:21] (2s)  >>> Created relation AstGenerated::Assign_.getValue/0#dispred#53d00b56#fb_10#join_rhs/2@48cc0eb7 with 72 rows and digest e8c9cfbaj3vmqc5cunhpdskrhf4.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Function::FunctionDef#ffa22159/2@983fb7oa
+[2026-11-22 11:24:21] (2s)  >>> Created relation Function::FunctionDef#ffa22159/2@983fb7oa with 55 rows and digest 5b4cd4ivlk80h1aucnbj588tr03.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate project#Function::FunctionDef#ffa22159/1@f2fc940q
+[2026-11-22 11:24:21] (2s)  >>> Created relation project#Function::FunctionDef#ffa22159/1@f2fc940q with 55 rows and digest 8aba97rqn57ld67kmn7u1ft98tb.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Class::ClassDef#83097204/1@76de69al
+[2026-11-22 11:24:21] (2s)  >>> Created relation Class::ClassDef#83097204/1@76de69al with 17 rows and digest b3b576lr3umgjcp4u45k0g3c24e.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate Stmts::AssignStmt#45f46a75/1@9038df0r
+[2026-11-22 11:24:21] (2s)  >>> Created relation Stmts::AssignStmt#45f46a75/1@9038df0r with 179 rows and digest 339bee50vti6nfqnqno4tl9brd8.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate AstGenerated::Assign__not_Stmts::AssignStmt_Class::ClassDef_Function::FunctionDef#9571075b/1@897705k1
+[2026-11-22 11:24:21] (2s)  >>> Created relation AstGenerated::Assign__not_Stmts::AssignStmt_Class::ClassDef_Function::FunctionDef#9571075b/1@897705k1 with 0 rows and digest THIS-RELATION-HAS-NO-TUPLES.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate AstGenerated::AstNode_.toString/0#dispred#192f27b5/2@6c0173q1
+[2026-11-22 11:24:21] (2s)  >>> Created relation AstGenerated::AstNode_.toString/0#dispred#192f27b5/2@6c0173q1 with 5442 rows and digest 899b243e6e8mkutv32g832i27hd.
+[2026-11-22 11:24:21] (2s) Starting to evaluate predicate project##AstGenerated::AstNode_.toString/0#dispred#192f27b5Merge/1@cc420fc6
+[2026-11-22 11:24:22] (2s)  >>> Created relation project##AstGenerated::AstNode_.toString/0#dispred#192f27b5Merge/1@cc420fc6 with 5442 rows and digest b7c383fdemb3ceteu8kglh3ivr6.
+[2026-11-22 11:24:22] (2s) Starting to evaluate predicate __#Files::Location.hasLocationInfo/5#dispred#143bb906Merge__#AstExtended::AstNode.getLocation/0#disp__#antijoin_rhs/7@eb2766qm
+[2026-11-22 11:24:22] (2s)  >>> Created relation __#Files::Location.hasLocationInfo/5#dispred#143bb906Merge__#AstExtended::AstNode.getLocation/0#disp__#antijoin_rhs/7@eb2766qm with 2 rows and digest 3d4103ec4q63ls1h9ppusabs101.
+[2026-11-22 11:24:22] (2s) Starting to evaluate predicate #select#query/8@98effc39
+[2026-11-22 11:24:22] (2s)  >>> Created relation #select#query/8@98effc39 with 2 rows and digest 0e8106ccrmlvl0veru02lv17ke1.
+[2026-11-22 11:24:22] (2s) Query done
+[2026-11-22 11:24:22] (2s) Sequence stamp origin is -5842838082868238924
+[2026-11-22 11:24:22] (2s) Pausing evaluation to sync to disk at sequence stamp o+0
+[2026-11-22 11:24:22] (2s) Unpausing evaluation
+[2026-11-22 11:24:22] Evaluation of C:\Users\jojua\OneDrive\Documentos\Proyectos 7°\Seguridad informatica\codeql-custom-queries-python\example.ql produced BQRS results.
+[2026-11-22 11:24:22] [PROGRESS] execute queries> Evaluation completed (2.8s).
+[2026-11-22 11:24:22] Constructing in-process plumbing: codeql bqrs decode dummy.bqrs
+[2026-11-22 11:24:22] [PROGRESS] execute queries> Shutting down query evaluator.
+[2026-11-22 11:24:22] Pausing evaluation to close the cache at sequence stamp o+1
+[2026-11-22 11:24:22] The disk cache is freshly trimmed; leave it be.
+[2026-11-22 11:24:22] Unpausing evaluation
+[2026-11-22 11:24:22] This NaiveBuddyAllocator requested 0 eviction rounds.
+[2026-11-22 11:24:22] Exiting with code 0
