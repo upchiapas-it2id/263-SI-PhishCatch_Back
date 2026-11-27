@@ -6,6 +6,7 @@ from fastapi.responses import JSONResponse
 
 from app.api.v1.api import api_router
 from app.core.config import settings
+from app.core.middleware import RateLimitMiddleware, SecurityHeadersMiddleware
 from app.db.base_class import Base
 from app.db.session import engine
 from app.models import ScanHistory, User
@@ -38,6 +39,9 @@ if settings.BACKEND_CORS_ORIGINS:
         allow_methods=["*"],
         allow_headers=["*"],
     )
+
+app.add_middleware(RateLimitMiddleware, general_limit=60, auth_limit=10, window_seconds=60)
+app.add_middleware(SecurityHeadersMiddleware)
 
 
 @app.get("/", tags=["Root"])
